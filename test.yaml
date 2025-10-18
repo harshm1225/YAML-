@@ -1,0 +1,48 @@
+# 1.Key Value Pairs
+name: Harshal
+employee_id: 01
+department: DevOps
+
+# 2. List
+languages:
+  - English
+  - Hindi 
+  - Marathi
+  - Gujarati
+
+# 3. Map 
+#contact:
+#  phone: 9850489410
+#  email: "harshalmahajan173@gmail.com"  
+
+# 4. Nested structures
+contact:
+  phone: 9850489410
+  email: "harshalmahajan173@gmail.com"
+  adresses:
+    street: "Baker street"
+    city: Pune 
+    zip: 43521
+
+
+
+# 5. List of Map
+experience:
+  - company: TCS 
+    role: Junior DevOps Engineer 
+  - company: XYZ 
+    role: DevOps Engineer 
+
+# 6. Scalars
+salary: 12000000
+if_full_time: true 
+bonus: null 
+
+# 7. Comments
+# This is first step 
+# This is second step
+# This is third step
+
+
+
+
